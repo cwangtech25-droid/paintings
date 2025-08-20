@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Listing | Basco Paints (Clone)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="Explore Basco Paints' range of exterior paints, waterproofing products, special effects, and more. Filter by product type, surface, finish, range, and class.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="header-top container">
+      <ul class="user-type">
+        <li><a href="#" class="active">Homeowner</a></li>
+        <li><a href="#">Professional</a></li>
+      </ul>
+      <ul class="header-nav">
+        <li><a href="#">Price</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="#">Find a Store</a></li>
+        <li><a href="tel:0800221331">0800 221 331</a></li>
+        <li><a href="#">Basco Paints Uganda</a></li>
+      </ul>
+      <ul class="header-social">
+        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+      </ul>
+    </div>
+    <div class="header-bottom container">
+      <a href="#" class="logo"><img src="assets/duracoat-logo.png" alt="Duracoat Logo"></a>
+      <nav>
+        <ul class="main-menu">
+          <li class="has-child"><a href="product-listing.html">Choose Paints & Texture</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="#">Paints</a></li>
+                <li><a href="#">Texture Finishes</a></li>
+                <li><a href="#">Special Effects</a></li>
+                <li><a href="#">Waterproofing</a></li>
+                <li><a href="#">Protective Coating</a></li>
+                <li><a href="#">Primers & Undercoats</a></li>
+              </ul>
+              <a href="#" class="view-all">View All</a>
+            </div>
+          </li>
+          <li class="has-child"><a href="#">Choose Colour</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="colour-catalogue.html">Colour Pallets</a></li>
+                <li><a href="colour-visualiser.html">Colour Visualizer</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="has-child"><a href="#">Get Service</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="#">Colour Consultancy Services</a></li>
+                <li><a href="#">Waterproofing Services</a></li>
+                <li><a href="painting-services.html">Painting Services</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="ideas-gallery.html">Get Inspired</a></li>
+          <li class="has-child"><a href="#">Offers</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="#">Zawadika loyalty program</a></li>
+                <li><a href="#">Special Promotions</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-search">
+        <input type="text" placeholder="What are you looking for?">
+        <button><img src="assets/search.svg" alt="Search"></button>
+      </div>
+    </div>
+  </header>
+  <!-- SPOTLIGHT -->
+  <section class="spotlight">
+    <div class="spotlight-desc">
+      <h3>Be spoilt for choice</h3>
+    </div>
+    <img src="assets/listing-page-spotlight.jpg" alt="Product Listing Spotlight" class="spotlight-img">
+  </section>
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb">
+    <ul>
+      <li><a href="#"><span>⌂</span> Home</a></li>
+      <li>Product Listing</li>
+    </ul>
+  </nav>
+  <!-- FILTERS + PRODUCT LISTING -->
+  <main class="listing-dual-col">
+    <div class="container flex">
+      <!-- Filters Sidebar -->
+      <aside class="filters">
+        <div class="heading">
+          <h3>Filter</h3>
+          <a href="#" class="clear">Clear All</a>
+        </div>
+        <div class="filter-group">
+          <h4>Product Type</h4>
+          <ul>
+            <li><a href="#" class="filterval">PAINT</a></li>
+            <li><a href="#" class="filterval">TEXTURE FINISH</a></li>
+            <li><a href="#" class="filterval">SPECIAL EFFECTS</a></li>
+            <li><a href="#" class="filterval">WATERPROOFING</a></li>
+            <li><a href="#" class="filterval">GLUES & ADHESIVES</a></li>
+            <li><a href="#" class="filterval">AUTO FINISH</a></li>
+            <li><a href="#" class="filterval">PROTECTIVE COATING</a></li>
+            <li><a href="#" class="filterval">PRIMERS & UNDERCOATS</a></li>
+            <li><a href="#" class="filterval">SKIMMING</a></li>
+            <li><a href="#" class="filterval">OTHERS</a></li>
+          </ul>
+        </div>
+        <div class="filter-group">
+          <h4>Surface</h4>
+          <ul>
+            <li><a href="#" class="filterval">INTERIOR</a></li>
+            <li><a href="#" class="filterval active">EXTERIOR</a></li>
+            <li><a href="#" class="filterval">ROOF</a></li>
+            <li><a href="#" class="filterval">FLOOR</a></li>
+            <li><a href="#" class="filterval">WOOD</a></li>
+            <li><a href="#" class="filterval">METAL</a></li>
+            <li><a href="#" class="filterval">AUTO FINISH</a></li>
+          </ul>
+        </div>
+        <div class="filter-group">
+          <h4>Finish</h4>
+          <ul>
+            <li><a href="#" class="filterval">MATT</a></li>
+            <li><a href="#" class="filterval">SATIN</a></li>
+            <li><a href="#" class="filterval">SILK</a></li>
+            <li><a href="#" class="filterval">GLOSS</a></li>
+            <li><a href="#" class="filterval">EGGSHELL</a></li>
+            <li><a href="#" class="filterval">CLEAR</a></li>
+          </ul>
+        </div>
+        <div class="filter-group">
+          <h4>Range</h4>
+          <ul>
+            <li><a href="#" class="filterval">ULTIMA</a></li>
+            <li><a href="#" class="filterval">DURACOAT</a></li>
+            <li><a href="#" class="filterval">AQUATECH</a></li>
+            <li><a href="#" class="filterval">WOODTECH</a></li>
+            <li><a href="#" class="filterval">SAN MARCO</a></li>
+            <li><a href="#" class="filterval">SAN DECO</a></li>
+            <li><a href="#" class="filterval">BASCO</a></li>
+            <li><a href="#" class="filterval">DURABOND</a></li>
+          </ul>
+        </div>
+        <div class="filter-group">
+          <h4>Product Class</h4>
+          <ul>
+            <li><a href="#" class="filterval">SUPER PREMIUM</a></li>
+            <li><a href="#" class="filterval">PREMIUM</a></li>
+            <li><a href="#" class="filterval">TRADE</a></li>
+            <li><a href="#" class="filterval">ECONOMY</a></li>
+          </ul>
+        </div>
+      </aside>
+      <!-- Product Listing Grid -->
+      <section class="prd-range">
+        <div class="heading"><h3>Explore our range</h3></div>
+        <div class="content">
+          <ul class="prd-display">
+            <li class="prd-cont">
+              <div class="thumb"><img src="assets/P8-New.png" alt="Duracoat Vinyl Matt Deluxe"></div>
+              <div class="title">Duracoat Vinyl Matt Deluxe</div>
+              <ul class="icons">
+                <li><img src="assets/01_5.png" alt="5 Year Warranty"><span>5 Year Warranty</span></li>
+                <li><img src="assets/02_3.png" alt="Easy to Clean"><span>Easy to Clean</span></li>
+                <li><img src="assets/03_5.png" alt="Excellent outdoor durability"><span>Excellent outdoor durability</span></li>
+              </ul>
+              <div class="cta"><a href="#">View Product</a></div>
+            </li>
+            <li class="prd-cont">
+              <div class="thumb"><img src="assets/WP2.png" alt="Duracoat Aquatech PW 203"></div>
+              <div class="title">Duracoat Aquatech PW 203</div>
+              <ul class="icons">
+                <li><img src="assets/gloss-finish.png" alt=""><span>Chloride free, does not affect reinforcement</span></li>
+                <li><img src="assets/gloss-finish.png" alt=""><span>Improves workability</span></li>
+                <li><img src="assets/gloss-finish.png" alt=""><span>Makes concrete/plaster water tight or impermeable</span></li>
+              </ul>
+              <div class="cta"><a href="#">View Product</a></div>
+            </li>
+            <li class="prd-cont">
+              <div class="thumb"><img src="assets/WP1.png" alt="Duracoat Aquatech LQ 202"></div>
+              <div class="title">Duracoat Aquatech LQ 202</div>
+              <ul class="icons">
+                <li><img src="assets/gloss-finish.png" alt=""><span>Chloride free, does not affect reinforcement</span></li>
+                <li><img src="assets/gloss-finish.png" alt=""><span>Compatible with all types of cement</span></li>
+                <li><img src="assets/gloss-finish.png" alt=""><span>Improves workability</span></li>
+              </ul>
+              <div class="cta"><a href="#">View Product</a></div>
+            </li>
+            <li class="prd-cont">
+              <div class="thumb"><img src="assets/real-roc-30kgs.png" alt="Duracoat Real Roc"></div>
+              <div class="title">Duracoat Real Roc</div>
+              <ul class="icons">
+                <li><img src="assets/01_2.png" alt=""><span>Available in 0.5MM, 1MM, 2MM & 3MM thickness</span></li>
+                <li><img src="assets/02_1.png" alt=""><span>Available in wide range of shades</span></li>
+                <li><img src="assets/04_2.png" alt=""><span>Excellent Antifungal, Anti Algae and Anti Mould</span></li>
+              </ul>
+              <div class="cta"><a href="#">View Product</a></div>
+            </li>
+            <li class="prd-cont">
+              <div class="thumb"><img src="assets/P17.png" alt="Duracoat Ultima Aqua Gloss Enamel"></div>
+              <div class="title">Duracoat Ultima Aqua Gloss Enamel</div>
+              <ul class="icons">
+                <li><img src="assets/03_11.png" alt=""><span>Odour Free</span></li>
+                <li><img src="assets/04_11.png" alt=""><span>Non Yellowing</span></li>
+                <li><img src="assets/01_6.png" alt=""><span>Outstanding Stain Resistance</span></li>
+              </ul>
+              <div class="cta"><a href="#">View Product</a></div>
+            </li>
+            <!-- Add more products as needed ... -->
+          </ul>
+          <!-- Pager -->
+          <div class="pager">
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">Next</a>
+            <a href="#">Last</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- Inspiration Gallery -->
+  <section class="inspiration-gallery">
+    <h2>Inspiration gallery</h2>
+    <p>Confused about how to craft your dream space? We have curated the trending aesthetics for you</p>
+    <ul class="gallery-list">
+      <li><img src="assets/Special-Effects-09.png" alt="Modern grey dining area"><span>Modern grey dining area</span></li>
+      <li><img src="assets/Special-Effects-08.png" alt="Modern hallway with brown accent wall"><span>Modern hallway with brown accent wall</span></li>
+      <li><img src="assets/Special-Effects-07.png" alt="Burnt orange textured wall"><span>Burnt orange textured wall</span></li>
+      <li><img src="assets/Special-Effects-06.png" alt="Large living room with purple walls"><span>Large living room with purple walls</span></li>
+      <li><img src="assets/Special-Effects-05.png" alt="Contemporary drawing room space"><span>Contemporary drawing room space</span></li>
+      <li><img src="assets/Special-Effects-04.png" alt="Stylish living room deck"><span>Stylish living room deck</span></li>
+      <li><img src="assets/Special-Effects-03.png" alt="Modern grey bedroom design"><span>Modern grey bedroom design</span></li>
+      <li><img src="assets/Special-Effects-02.png" alt="Sophisticated hallway design"><span>Sophisticated hallway design</span></li>
+      <li><img src="assets/Special-Effects-01.png" alt="Spacious living room design"><span>Spacious living room design</span></li>
+    </ul>
+    <a href="#" class="cta">View All</a>
+  </section>
+  <!-- Expert Service Form -->
+  <section class="expert-service">
+    <h3>Our expert service</h3>
+    <p>Book a site evaluation with our service experts</p>
+    <form class="expert-form">
+      <label>Type of Service:</label>
+      <div>
+        <label><input type="radio" name="service" value="Painting" checked> Painting Services</label>
+        <label><input type="radio" name="service" value="Colour Consultancy"> Colour Consultancy</label>
+        <label><input type="radio" name="service" value="Waterproofing"> Waterproofing Solutions</label>
+      </div>
+      <input type="text" name="name" placeholder="Name*" required>
+      <input type="email" name="email" placeholder="Email*" required>
+      <input type="tel" name="mobile" placeholder="Mobile*" required>
+      <input type="text" name="zip" placeholder="Zip code*" required>
+      <textarea name="query" placeholder="Query"></textarea>
+      <label>
+        <input type="checkbox" name="terms" required>
+        By proceeding, you are authorizing Basco Paints and its enrolled contractors to get in touch with you via SMS, calls, or e-mails. I agree to the <a href="#"><strong>privacy policy</strong></a>.
+      </label>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+  <!-- Store Locator -->
+  <section class="store-locator">
+    <h3>Find your nearest store</h3>
+    <input type="text" placeholder="Enter City to locate a store">
+    <button>Search</button>
+  </section>
+  <!-- Bottom Search -->
+  <section class="bottom-search-wrap">
+    <h3>Looking for something else?</h3>
+    <div class="search-cont">
+      <input type="text" placeholder="Search">
+      <button><img src="assets/search.svg" alt="Search"></button>
+    </div>
+    <div class="search-tags">
+      <ul>
+        <li><a href="#">Painting Services</a></li>
+      </ul>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-logo"><img src="assets/footer-logo.png" alt="Footer Logo"></div>
+      <div class="footer-desc">
+        <p>Basco Products (K) Ltd. is a leading paint manufacturer committed to delivering superior and innovative products.</p>
+        <a href="#">Read More</a>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+      </ul>
+      <ul class="footer-contact">
+        <li><a href="mailto:customerservice@bascopaints.com">customerservice@bascopaints.com</a></li>
+        <li><a href="tel:800221331">0800 221 331</a></li>
+        <li><a href="#">Get in touch</a></li>
+      </ul>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>
+          <input type="email" placeholder="Enter Email" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <ul class="footer-social">
+        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2025 Basco Paints. All Rights Reserved</span>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li>|</li>
+        <li><a href="#">Terms and Conditions</a></li>
+        <li>|</li>
+        <li><a href="#">Disclaimer</a></li>
+        <li>|</li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+      <div class="loyalty-app">
+        <span>Download the Zawadika Loyalty App</span>
+        <a href="#"><img src="assets/app-store-icon.png" alt="App Store"></a>
+        <a href="#"><img src="assets/google-play-icon.png" alt="Google Play"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

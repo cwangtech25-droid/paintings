@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Duracoat Colour Visualiser Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Colour Visualiser for your paint projects. Create your dream space with our home color visualizer, making color selection easy." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-top">
+      <ul class="user-type">
+        <li><a href="#" class="active">Homeowner</a></li>
+        <li><a href="#">Professional</a></li>
+      </ul>
+      <ul class="header-nav">
+        <li><a href="#">Price</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="#">Find a Store</a></li>
+        <li><a href="tel:0800221331">0800 221 331</a></li>
+        <li><a href="#">Basco Paints Uganda</a></li>
+      </ul>
+      <ul class="header-social">
+        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+      </ul>
+    </div>
+    <div class="container header-bottom">
+      <a href="#" class="logo"><img src="assets/duracoat-logo.png" alt="Duracoat Logo"></a>
+      <nav>
+        <ul class="main-menu">
+          <li class="has-child"><a href="product-listing.html">Choose Paints & Texture</a>
+            <div class="dropdown">
+              <ul>
+                <li><a href="product-listing.html">Paints</a></li>
+                <li><a href="#">Texture Finishes</a></li>
+                <li><a href="#">Special Effects</a></li>
+                <li><a href="#">Waterproofing</a></li>
+                <li><a href="#">Protective Coating</a></li>
+                <li><a href="#">Primers & Undercoats</a></li>
+              </ul>
+              <a href="product-listing.html" class="view-all">View All</a>
+            </div>
+          </li>
+          <li><a href="colour-visualiser.html">Choose Colour</a></li>
+          <li><a href="#">Get Service</a></li>
+          <li><a href="ideas-gallery.html">Get Inspired</a></li>
+          <li><a href="#">Offers</a></li>
+        </ul>
+      </nav>
+      <div class="header-search">
+        <input type="text" placeholder="What are you looking for?">
+        <button><img src="assets/search.svg" alt="Search"></button>
+      </div>
+    </div>
+  </header>
+  <!-- Slide Out Panel -->
+  <aside class="side-panel">
+    <ul>
+      <li><a href="#"><img src="assets/product-finder.png" alt=""><span>Product Finder</span></a></li>
+      <li><a href="#"><img src="assets/visualiser.png" alt=""><span>Visualiser</span></a></li>
+      <li><a href="#"><img src="assets/get-in-touch.png" alt=""><span>Get in Touch</span></a></li>
+      <li><a href="#"><img src="assets/resources.png" alt=""><span>Resources</span></a></li>
+    </ul>
+  </aside>
+  <!-- Spotlight -->
+  <section class="spotlight">
+    <div class="spotlight-desc">
+      <h3>7000+ shades, textures</h3>
+      <h4>Explore the entire Colour Spectra, and a multitude of textures, at the click of a button.</h4>
+    </div>
+    <img src="assets/color-visualiser-spotlight.jpg" alt="Colour Spectra" class="spotlight-img">
+  </section>
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb">
+    <ul>
+      <li><a href="#"><span>⌂</span> Home</a></li>
+      <li>Colour Visualiser</li>
+    </ul>
+  </nav>
+  <!-- Visualiser Steps -->
+  <section class="visualiser-section">
+    <h2>Colour Expert Visualizer</h2>
+    <div class="steps">
+      <ul>
+        <li class="filled">Step 01</li>
+        <li>Step 02</li>
+        <li>Step 03</li>
+      </ul>
+    </div>
+    <!-- Step 1: Paintable Photos -->
+    <div class="step step1">
+      <h3>Explore Our Paintable Photos</h3>
+      <ul class="tabs">
+        <li><a href="#" class="active" data-tab="living">Living Room</a></li>
+        <li><a href="#" data-tab="kitchen">Kitchen</a></li>
+        <li><a href="#" data-tab="bedroom">Bedroom</a></li>
+        <li><a href="#" data-tab="bathroom">Bathroom</a></li>
+      </ul>
+      <div class="photos">
+        <div class="photo-tab active" id="living">
+          <img src="assets/living1.jpg" alt="Living Room 1">
+          <img src="assets/living2.jpg" alt="Living Room 2">
+          <img src="assets/living3.jpg" alt="Living Room 3">
+        </div>
+        <div class="photo-tab" id="kitchen" style="display:none;">
+          <img src="assets/kitchen1.jpg" alt="Kitchen 1">
+          <img src="assets/kitchen2.jpg" alt="Kitchen 2">
+          <img src="assets/kitchen3.jpg" alt="Kitchen 3">
+        </div>
+        <div class="photo-tab" id="bedroom" style="display:none;">
+          <img src="assets/bedroom1.jpg" alt="Bedroom 1">
+          <img src="assets/bedroom2.jpg" alt="Bedroom 2">
+          <img src="assets/bedroom3.jpg" alt="Bedroom 3">
+        </div>
+        <div class="photo-tab" id="bathroom" style="display:none;">
+          <img src="assets/bathroom1.jpg" alt="Bathroom 1">
+          <img src="assets/bathroom2.jpg" alt="Bathroom 2">
+          <img src="assets/bathroom3.jpg" alt="Bathroom 3">
+        </div>
+      </div>
+    </div>
+    <!-- Step 2: Browse Paint Colours -->
+    <div class="step step2" style="display:none;">
+      <h3>Browse Paint Colours</h3>
+      <ul class="colour-tabs">
+        <li class="active" data-colour="all"><span style="background: #fff;"></span>All</li>
+        <li data-colour="orange"><span style="background: #FF902D;"></span>Vibrant Oranges</li>
+        <li data-colour="neutral"><span style="background: #EEE8E2;"></span>Warm Neutrals</li>
+        <!-- ... more colours ... -->
+      </ul>
+      <div class="colour-pallets">
+        <!-- Example Pallet -->
+        <div class="colour-pallet active" id="all">
+          <div class="pallet" style="background: #AA829C;">H072</div>
+          <div class="pallet" style="background: #C27A8D;">H071</div>
+          <div class="pallet" style="background: #E7B1C8;">H070</div>
+          <!-- ... more pallets ... -->
+        </div>
+        <!-- More colour-pallet divs for each tab -->
+      </div>
+      <div class="pager">
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <span>...</span>
+        <a href="#">Next</a>
+      </div>
+      <a class="next-step" href="#">Next</a>
+    </div>
+    <!-- Step 3: Visualize Your Room -->
+    <div class="step step3" style="display:none;">
+      <h3>Visualize Your Room</h3>
+      <div class="visualise-controls">
+        <button class="download-btn">Download Now</button>
+        <button class="reset-btn">Reset</button>
+      </div>
+      <div class="visual-room">
+        <canvas id="room-canvas" width="600" height="300"></canvas>
+      </div>
+    </div>
+  </section>
+  <!-- Store Locator -->
+  <section class="store-locator">
+    <h3>Find your nearest store</h3>
+    <input type="text" placeholder="Enter City to locate a store">
+    <button>Search</button>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-logo"><img src="assets/footer-logo.png" alt="Footer Logo"></div>
+      <div class="footer-desc">
+        <p>Basco Products (K) Ltd. is a leading paint manufacturer committed to delivering superior and innovative products.</p>
+        <a href="#">Read More</a>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+      </ul>
+      <ul class="footer-contact">
+        <li><a href="mailto:customerservice@bascopaints.com">customerservice@bascopaints.com</a></li>
+        <li><a href="tel:800221331">0800 221 331</a></li>
+        <li><a href="#">Get in touch</a></li>
+      </ul>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>
+          <input type="email" placeholder="Enter Email" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <ul class="footer-social">
+        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2025 Basco Paints. All Rights Reserved</span>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li>|</li>
+        <li><a href="#">Terms and Conditions</a></li>
+        <li>|</li>
+        <li><a href="#">Disclaimer</a></li>
+        <li>|</li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+      <div class="loyalty-app">
+        <span>Download the Zawadika Loyalty App</span>
+        <a href="#"><img src="assets/app-store-icon.png" alt="App Store"></a>
+        <a href="#"><img src="assets/google-play-icon.png" alt="Google Play"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
