@@ -42,7 +42,7 @@ body {
   width: 22px; height: 22px; filter: brightness(1.2);
 }
 .main-header {
-  background: #fff;
+  /* background: #fff; */
   box-shadow: 0 2px 10px rgba(25,75,143,0.06);
   position: sticky;
   top: 0; z-index: 100;
@@ -118,7 +118,7 @@ body {
   border-radius: 5px;
 }
 .spotlight {
-  background: #e0eaf9;
+  /* background: #e0eaf9; */
   padding: 2em 0 1em 0;
   text-align: center;
 }
@@ -132,7 +132,7 @@ body {
   border-radius: 8px;
 }
 .breadcrumb {
-  background: #f8f9fa;
+  /* background: #f8f9fa; */
   padding: 0.8em 0;
 }
 .breadcrumb ul {
@@ -409,7 +409,7 @@ body {
 /* about us */
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: #f7f8fa;
+  /* background: #f7f8fa; */
   color: #222;
   margin: 0;
 }
@@ -651,7 +651,7 @@ body {
 .breadcrumb ul { display: flex; gap: 1em; list-style: none; margin: 0; padding: 0; }
 .breadcrumb ul li { font-size: 1em; }
 .breadcrumb ul li a { color: #194b8f; text-decoration: none; }
-.visualiser-section { background: #fff; padding: 2em 0; text-align: center; }
+/* .visualiser-section { background: #fff; padding: 2em 0; text-align: center; } */
 .visualiser-section h2 { font-size: 2em; color: #194b8f; margin-bottom: 0.5em; }
 .steps ul { display: flex; gap: 2em; justify-content: center; margin-bottom: 1.5em; list-style: none; padding: 0;}
 .steps ul li { background: #e0eaf9; color: #194b8f; font-weight: bold; padding: 0.7em 1.2em; border-radius: 5px; }
@@ -670,9 +670,9 @@ body {
 .colour-pallets { display: flex; justify-content: center; flex-wrap: wrap; gap: 1em; }
 .colour-pallet { display: none; gap: 1em; flex-wrap: wrap; }
 .colour-pallet.active { display: flex; }
-.colour-pallet .pallet { width: 90px; height: 90px; border-radius: 6px; color: #fff; font-weight: bold; display: flex; align-items: flex-end; justify-content: center; font-size: 1.1em; padding-bottom: 0.3em;}
+/* .colour-pallet .pallet { width: 90px; height: 90px; border-radius: 6px; color: #fff; font-weight: bold; display: flex; align-items: flex-end; justify-content: center; font-size: 1.1em; padding-bottom: 0.3em;} */
 .pager { margin: 1.2em 0; }
-.pager a { color: #194b8f; background: #e0eaf9;}
+/* .pager a { color: #194b8f; background: #e0eaf9;} */
 
 /* home */
 
@@ -1075,7 +1075,8 @@ body {
 .bottom-search-wrap button img { width: 18px; }
 .bottom-search-wrap .search-tags ul { display: flex; gap: 0.7em; list-style: none; margin: 1em 0 0 0; padding: 0;}
 .bottom-search-wrap .search-tags ul li a { color: #194b8f; text-decoration: underline; }
-.footer { background: #194b8f; color: #fff; padding: 2em 0 1em 0; margin-top: 2em;}
+.footer {background: url("assets/bosco_4.jpg") no-repeat center center; background-size: cover; color: #fff; padding: 2em 0 1em 0; margin-top: 2em; position: relative; z-index: 1; }
+.footer::before {content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(25, 75, 143, 0.7); z-index: -1; }
 .footer-top { display: flex; gap: 2em; align-items: flex-start; flex-wrap: wrap;}
 .footer-logo img { height: 40px; }
 .footer-desc p { margin: 0.7em 0; }
@@ -1106,4 +1107,453 @@ body {
   .footer { padding: 1em 0 0.5em 0;}
   .footer-logo img { height: 24px;}
 }
+
+.has-child {
+  position: relative;
+}
+.has-child .dropdown {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: #fff;
+  min-width: 220px;
+  box-shadow: 0 2px 8px #194b8f33;
+  border-radius: 6px;
+  z-index: 100;
+}
+.has-child.open .dropdown {
+  display: block;
+}
+.has-child .dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.has-child .dropdown ul li a {
+  display: block;
+  color: #194b8f;
+  padding: 0.7em 1em;
+  text-decoration: none;
+}
+.has-child .dropdown ul li a:hover,
+.has-child .dropdown ul li a:focus {
+  background: #e0eaf9;
+  outline: none;
+}
+
+/* Navbar container */
+.navbar {
+  overflow: hidden;
+  background-color: #fb9902;
+  font-family: Arial;
+}
+
+/* Links inside the navbar */
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: #00ffff;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* The dropdown container */
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: #00ffff;
+  padding: 14px 16px;
+  background-color: inherit;
+  font: inherit; /* Important for vertical align on mobile phones */
+  margin: 0; /* Important for vertical align on mobile phones */
+}
+
+/* Add a red background color to navbar links on hover */
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: orange;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  width: 100%;
+  left: 0;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Mega Menu header, if needed */
+.dropdown-content .header {
+  background: orange;
+  padding: 16px;
+  color: white;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 10px;
+  height: 250px;
+  background: url("assets/nav_bar.jpg") no-repeat center center;
+  background-size: cover; /* makes the image fill the box */
+}
+
+
+
+/* Style links inside the columns */
+.column a {
+  float: none;
+  color: #ff0090;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+/* Add a background color on hover */
+.column a:hover {
+  background-color: #ddd;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.dropdown-content {
+  background: url('assets/nav_bar.jpg') no-repeat center center;
+  background-size: cover;
+  color: #ff0090; /* optional: makes text visible on dark backgrounds */
+}
+
+/* Color Pallet */
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f4f6f9, #e8ecf3);
+      color: #333;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      font-weight: 700;
+      margin: 30px 0 20px;
+      color: #222;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #444;
+      text-transform: uppercase;
+      border-bottom: 3px solid #ddd;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-top: 40px;
+    }
+
+    /* Palettes Layout */
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 15px;
+      margin: 20px auto;
+      max-width: 1000px;
+    }
+
+    /* Color Boxes */
+    .color-box {
+      position: relative;
+      height: 100px;
+      border-radius: 12px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .color-box:hover {
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+
+    /* Label inside the box */
+    .color-label {
+      background: rgba(0,0,0,0.55);
+      color: #fff;
+      font-size: 0.9rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      transition: background 0.3s;
+    }
+
+    .color-box:hover .color-label {
+      background: rgba(255,255,255,0.9);
+      color: #111;
+      font-weight: 600;
+    }
+
+    /* Category Icons */
+    h2::before {
+      margin-right: 10px;
+      font-size: 1.5rem;
+    }
+    h2:nth-of-type(1)::before { content: "🔥"; }
+    h2:nth-of-type(2)::before { content: "❄️"; }
+    h2:nth-of-type(3)::before { content: "⚡"; }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .color-box {
+        height: 80px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+
+   body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 20px;
+  color: #333;
+}
+
+    h1, h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .color-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+    }
+
+    .color-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .color-box {
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .color-label {
+      display: block;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      background: #f1f1f1;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    /* Make text visible for bright colors */
+    .dark-text {
+      color: #000 !important;
+    }
+
+     /* body background image */
+     body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Background image with opacity */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("assets/bosco_2.jpg") no-repeat center center fixed;
+  background-size: cover;
+  opacity: 1;  /* adjust opacity here (0.1 - 1) */
+  z-index: -1;   /* keep it behind all content */
+}
+
+/* header social media text & icon */
+
+.social-icons img {
+  filter: brightness(0) invert(1); /* makes icons white */
+}
+
+.social-icons a:hover img {
+  filter: brightness(0) saturate(100%) invert(40%) sepia(90%) saturate(600%) hue-rotate(200deg); /* hover tint */
+}
+
+.social-icons a {
+  color: #0077cc; /* change to your desired color */
+}
+.social-icons a:hover {
+  color: #ff6600; /* hover effect */
+}
+
+/* Contact Hero */
+.contact-hero {
+  background: linear-gradient(to right, #ffa500, #0059b3);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+.contact-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.contact-hero p {
+  font-size: 1.1rem;
+}
+
+/* Contact Grid */
+.contact-section {
+  margin: 3rem auto;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+.contact-info ul li {
+  margin: 0.5rem 0;
+}
+.contact-info a {
+  color: #0059b3;
+  text-decoration: none;
+}
+.social-links a img {
+  width: 30px;
+  margin-right: 10px;
+  transition: transform 0.2s;
+}
+.social-links a:hover img {
+  transform: scale(1.1);
+}
+
+/* Contact Form */
+.contact-form form {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.form-group {
+  margin-bottom: 1.2rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: bold;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.btn {
+  background: #ffa500;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #003366;
+}
+
+/* Map */
+.map-section {
+  margin-top: 2rem;
+  border-top: 3px solid #0059b3;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-form form {
+  background: url("assets/bosco_3.jpg") no-repeat center center;
+  background-size: cover;   /* makes it cover the whole form */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: #fff; /* ensures text is readable */
+  position: relative;
+  z-index: 1;
+}
+
+/* optional overlay for better readability */
+.contact-form form::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5); /* dark overlay */
+  border-radius: 8px;
+  z-index: -1;
+}
+
+
+
 

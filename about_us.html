@@ -2,93 +2,116 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>About Duracoat: Our Team and Vision (Clone)</title>
+  <title>About boscopaints: Our Team and Vision </title>
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <meta name="description" content="Learn about Duracoat, our dedicated team, and our core values. Discover our vision and commitment to providing quality paint and coating solutions.">
+  <meta name="description" content="Learn about boscopaints, our dedicated team, and our core values. Discover our vision and commitment to providing quality paint and coating solutions.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- HEADER -->
+  
+  <!-- Header -->
   <header class="main-header">
-    <div class="header-top container">
-      <ul class="user-type">
-        <li><a href="#" class="active">Homeowner</a></li>
-        <li><a href="#">Professional</a></li>
-      </ul>
-      <ul class="header-nav">
-        <li><a href="#">Price</a></li>
-        <li><a href="about_us.html">About Us</a></li>
-        <li><a href="#">Find a Store</a></li>
-        <li><a href="tel:0800221331">0800 221 331</a></li>
-        <li><a href="#">Basco Paints Uganda</a></li>
-      </ul>
-      <ul class="header-social">
-        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
-        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
-        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
-        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
-      </ul>
-    </div>
-    <div class="header-bottom container">
-      <a href="#" class="logo"><img src="assets/duracoat-logo.png" alt="Duracoat Logo"></a>
-      <nav>
-        <ul class="main-menu">
-          <li class="has-child"><a href="product_listing.html">Choose Paints & Texture</a>
-            <div class="dropdown">
-              <ul>
-                <li><a href="product_listing.html">Paints</a></li>
-                <li><a href="#">Texture Finishes</a></li>
-                <li><a href="#">Special Effects</a></li>
-                <li><a href="#">Waterproofing</a></li>
-                <li><a href="#">Protective Coating</a></li>
-                <li><a href="#">Primers & Undercoats</a></li>
-              </ul>
-              <a href="product_listing.html" class="view-all">View All</a>
-            </div>
-          </li>
-          <li class="has-child"><a href="#">Choose Colour</a>
-            <div class="dropdown">
-              <ul>
-                <li><a href="colour_catalogue.html">Colour Pallets</a></li>
-                <li><a href="colour_visualiser.html">Colour Visualizer</a></li>
-              </ul>
-            </div>
-          </li>
-          <li class="has-child"><a href="painting_services.html">Get Service</a>
-            <div class="dropdown">
-              <ul>
-                <li><a href="#">Colour Consultancy Services</a></li>
-                <li><a href="#">Waterproofing Services</a></li>
-                <li><a href="painting_services.html">Painting Services</a></li>
-              </ul>
-            </div>
-          </li>
-          <li><a href="ideas_gallery.html">Get Inspired</a></li>
-          <li class="has-child"><a href="ideas_gallery.html">Offers</a>
-            <div class="dropdown">
-              <ul>
-                <li><a href="#">Zawadika loyalty program</a></li>
-                <li><a href="#">Special Promotions</a></li>
-              </ul>
-            </div>
-          </li>
+    <div class="top-bar">
+      <div class="container flex-between">
+        <ul class="user-type">
+          <!-- <div class="Header-logo"><img src="assets/Logo.jpg" alt="Header Logo" style="width:120px; height:auto;"></div> -->
+          <!-- <li><a href="#" class="active">Homeowner</a></li> -->
+          <!-- <li><a href="#">Professional</a></li> -->
         </ul>
-      </nav>
-      <div class="header-search">
-        <input type="text" placeholder="What are you looking for?">
-        <button><img src="assets/search.svg" alt="Search"></button>
+        <ul class="top-nav">
+          <!-- <li><a href="#">Price</a></li> -->
+          <li><a href="about_us.html">About Us</a></li>
+          <!-- <li><a href="#">Find a Store</a></li> -->
+           <li><a href="email:"><span class="icon-phone"></span> info@boscopaints.com</a></li>
+          <li><a href="tel:0726323995"><span class="icon-phone"></span> 0726323995</a></li>
+          <li><a href="#">Bosco Paints </a></li>
+        </ul>
+        <ul class="social-icons">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
+          <li><a href="https://wa.me/254726323995" target="_blank" aria-label="WhatsApp"> <img src="assets/icon/whatsapp.svg" alt="WhatsApp"> </a></li>
+        </ul>
       </div>
     </div>
+   <header>
+  <div class="main-bar">
+    <div class="container flex-between">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="#"><img src="assets/Logo.jpg" alt="Duracoat Logo"></a>
+      </div>
+
+      <!-- Navbar -->
+      <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="painting_services.html">Painting Services</a>
+
+        <!-- Dropdown: Paints & Texture -->
+        <div class="dropdown">
+          <button class="dropbtn">Choose Paints & Texture
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="dropdown-content">
+            <div class="header">
+              <h2>Choose Paints & Texture</h2>
+            </div>
+            <div class="row">
+              <div class="column">
+                <h3>Paints</h3>
+                <a href="colour_catalogue.html"><strong>Interior</strong></a>
+                <a href="colour_catalogue.html">Exterior</a>
+                <a href="colour_catalogue.html">Metal</a>
+              </div>
+              <div class="column">
+                <h3>Texture Finishes</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+              <div class="column">
+                <h3>Putty</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ideas Gallery -->
+        <a href="#gallery">Ideas Gallery</a>
+
+        <!-- Dropdown: Choose Colour -->
+<div class="dropdown">
+  <button class="dropbtn">Choose Colour
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-content" style="background: url('assets/color1.jpg') no-repeat center center; background-size: cover;">
+    <div class="header">
+      <h2>Choose Colour</h2>
+    </div>
+    <div class="row">
+      <div class="column">
+        <h3>Colour Palettes</h3>
+        <a href="colour_pallets.html">Colour Palettes</a>
+      </div>
+      <div class="column">
+        <h3>Colour Visualizer</h3>
+        <a href="colour_visualiser.html">Colour Visualizer</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+   
+        <!-- Contact -->
+        <a href="contact.html">Contact</a>
+      </div>
+      <!-- End Navbar -->
   </header>
-  <!-- SLIDE PANEL -->
-  <aside class="side-panel">
-    <ul>
-      <li><a href="#"><img src="assets/product-finder.png" alt=""><span>Product Finder</span></a></li>
-      <li><a href="#"><img src="assets/visualiser.png" alt=""><span>Visualiser</span></a></li>
-      <li><a href="#"><img src="assets/get-in-touch.png" alt=""><span>Get in Touch</span></a></li>
-      <li><a href="#"><img src="assets/resources.png" alt=""><span>Resources</span></a></li>
-    </ul>
-  </aside>
+  
   <!-- SPOTLIGHT -->
   <section class="spotlight">
     <div class="spotlight-desc">
@@ -296,20 +319,14 @@
       <li><img src="assets/csr/duracoat-awards-of-academic-excellence-at-university-of-nairobi-1.webp"><span>Duracoat Awards of Academic Excellence at University of Nairobi</span></li>
     </ul>
   </section>
-  <!-- FOOTER -->
+ <!-- Footer -->
   <footer class="footer">
     <div class="container footer-top">
-      <div class="footer-logo"><img src="assets/footer-logo.png" alt="Footer Logo"></div>
-      <div class="footer-desc">
-        <p>Basco Products (K) Ltd. is a leading paint manufacturer committed to delivering superior and innovative products.</p>
-        <a href="#">Read More</a>
-      </div>
-      <ul class="footer-links">
-        <li><a href="#">About Us</a></li>
-      </ul>
+      <div class="footer-logo"><img src="assets/Logo.jpg" alt="Footer Logo"></div>
+            
       <ul class="footer-contact">
-        <li><a href="mailto:customerservice@bascopaints.com">customerservice@bascopaints.com</a></li>
-        <li><a href="tel:800221331">0800 221 331</a></li>
+        <li><a href="mailto:customerservice@bascopaints.com">info@boscopaints.com</a></li>
+        <li><a href="tel:800221331">+254 726 323 9951</a></li>
         <li><a href="#">Get in touch</a></li>
       </ul>
       <div class="newsletter">
@@ -320,28 +337,28 @@
         </form>
       </div>
       <ul class="footer-social">
-        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
-        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
-        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
-        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+        <li><a href="#"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
       </ul>
     </div>
     <div class="container footer-bottom">
-      <span>&copy; 2025 Basco Paints. All Rights Reserved</span>
+      <span>&copy; 2025 Bosco Paints. All Rights Reserved</span>
       <ul>
-        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="home.html">Home</a></li>
         <li>|</li>
-        <li><a href="#">Terms and Conditions</a></li>
+        <li><a href="painting_services.html">Painting Services</a></li>
         <li>|</li>
-        <li><a href="#">Disclaimer</a></li>
+        <li><a href="colour_catalogue.html">Choose Paints & texture</a></li>
         <li>|</li>
-        <li><a href="#">Sitemap</a></li>
+        <li><a href="ideas_gallery.html">Ideas Gallery</a></li>
+        <li>|</li>
+        <li><a href="colour_pallets.html">Choose Color</a></li>
+        <li>|</li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="loyalty-app">
-        <span>Download the Zawadika Loyalty App</span>
-        <a href="#"><img src="assets/app-store-icon.png" alt="App Store"></a>
-        <a href="#"><img src="assets/google-play-icon.png" alt="Google Play"></a>
-      </div>
+      
     </div>
   </footer>
   <script src="script.js"></script>

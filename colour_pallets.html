@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Duracoat Colour Visualiser Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Colour Visualiser for your paint projects. Create your dream space with our home color visualizer, making color selection easy." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+<!-- Header -->
+  <header class="main-header">
+    <div class="top-bar">
+      <div class="container flex-between">
+        <ul class="user-type">
+          <!-- <div class="Header-logo"><img src="assets/Logo.jpg" alt="Header Logo" style="width:120px; height:auto;"></div> -->
+          <!-- <li><a href="#" class="active">Homeowner</a></li> -->
+          <!-- <li><a href="#">Professional</a></li> -->
+        </ul>
+        <ul class="top-nav">
+          <!-- <li><a href="#">Price</a></li> -->
+          <li><a href="about_us.html">About Us</a></li>
+          <!-- <li><a href="#">Find a Store</a></li> -->
+           <li><a href="email:"><span class="icon-phone"></span> info@boscopaints.com</a></li>
+          <li><a href="tel:0726323995"><span class="icon-phone"></span> 0726323995</a></li>
+          <li><a href="#">Bosco Paints </a></li>
+        </ul>
+        <ul class="social-icons">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
+          <li><a href="https://wa.me/254726323995" target="_blank" aria-label="WhatsApp"> <img src="assets/icon/whatsapp.svg" alt="WhatsApp"> </a></li>
+        </ul>
+      </div>
+    </div>
+   <header>
+  <div class="main-bar">
+    <div class="container flex-between">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="#"><img src="assets/Logo.jpg" alt="Duracoat Logo"></a>
+      </div>
+
+      <!-- Navbar -->
+      <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="painting_services.html">Painting Services</a>
+
+        <!-- Dropdown: Paints & Texture -->
+        <div class="dropdown">
+          <button class="dropbtn">Choose Paints & Texture
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="dropdown-content">
+            <div class="header">
+              <h2>Choose Paints & Texture</h2>
+            </div>
+            <div class="row">
+              <div class="column">
+                <h3>Paints</h3>
+                <a href="colour_catalogue.html"><strong>Interior</strong></a>
+                <a href="colour_catalogue.html">Exterior</a>
+                <a href="colour_catalogue.html">Metal</a>
+              </div>
+              <div class="column">
+                <h3>Texture Finishes</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+              <div class="column">
+                <h3>Putty</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ideas Gallery -->
+        <a href="ideas_gallery.html">Ideas Gallery</a>
+
+        <!-- Dropdown: Choose Colour -->
+<div class="dropdown">
+  <button class="dropbtn">Choose Colour
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-content" style="background: url('assets/color1.jpg') no-repeat center center; background-size: cover;">
+    <div class="header">
+      <h2>Choose Colour</h2>
+    </div>
+    <div class="row">
+      <div class="column">
+        <h3>Colour Palettes</h3>
+        <a href="colour_pallets.html">Colour Palettes</a>
+      </div>
+      <div class="column">
+        <h3>Colour Visualizer</h3>
+        <a href="colour_visualiser.html">Colour Visualizer</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+   
+        <!-- Contact -->
+        <a href="contact.html">Contact</a>
+      </div>
+      <!-- End Navbar -->
+  </header>
+
+  <!-- Spotlight -->
+  <section class="spotlight">
+    <div class="spotlight-desc">
+      <h3>7000+ shades, textures</h3>
+      <h4>Explore the entire Colour Spectra, and a multitude of textures, at the click of a button.</h4>
+    </div>
+    <img src="assets/color-visualiser-spotlight.jpg" alt="Colour Spectra" class="spotlight-img">
+  </section>
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb">
+    <ul>
+      <li><a href="#"><span>⌂</span> Home</a></li>
+      <li>Colour Visualiser</li>
+    </ul>
+  </nav>
+  <!-- Visualiser Steps -->
+  <section class="visualiser-section">
+    <h2>Colour Expert Visualizer</h2>
+    <div class="steps">
+      <ul>
+        <li class="filled">Step 01</li>
+        <li>Step 02</li>
+        <li>Step 03</li>
+      </ul>
+    </div>
+    <!-- Step 1: Paintable Photos -->
+    <div class="step step1">
+      <h3>Explore Our Paintable Photos</h3>
+      <ul class="tabs">
+        <li><a href="#" class="active" data-tab="living">Living Room</a></li>
+        <li><a href="#" data-tab="kitchen">Kitchen</a></li>
+        <li><a href="#" data-tab="bedroom">Bedroom</a></li>
+        <li><a href="#" data-tab="bathroom">Bathroom</a></li>
+      </ul>
+      <div class="photos">
+        <div class="photo-tab active" id="living">
+          <img src="assets/living1.jpg" alt="Living Room 1">
+          <img src="assets/living2.jpg" alt="Living Room 2">
+          <img src="assets/living3.jpg" alt="Living Room 3">
+        </div>
+        <div class="photo-tab" id="kitchen" style="display:none;">
+          <img src="assets/kitchen1.jpg" alt="Kitchen 1">
+          <img src="assets/kitchen2.jpg" alt="Kitchen 2">
+          <img src="assets/kitchen3.jpg" alt="Kitchen 3">
+        </div>
+        <div class="photo-tab" id="bedroom" style="display:none;">
+          <img src="assets/bedroom1.jpg" alt="Bedroom 1">
+          <img src="assets/bedroom2.jpg" alt="Bedroom 2">
+          <img src="assets/bedroom3.jpg" alt="Bedroom 3">
+        </div>
+        <div class="photo-tab" id="bathroom" style="display:none;">
+          <img src="assets/bathroom1.jpg" alt="Bathroom 1">
+          <img src="assets/bathroom2.jpg" alt="Bathroom 2">
+          <img src="assets/bathroom3.jpg" alt="Bathroom 3">
+        </div>
+      </div>
+    </div>
+    <h1>🎨 Color Palette (40 Colors)</h1>
+  <div class="palette">
+    <!-- Auto-filled 40 cards -->
+    <div class="color-card"><div class="color-swatch" style="background:#FF5733">#FF5733</div><div class="color-info"><span>Color 1</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF6F61">#FF6F61</div><div class="color-info"><span>Color 2</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFC300">#FFC300</div><div class="color-info"><span>Color 3</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#DAF7A6">#DAF7A6</div><div class="color-info"><span>Color 4</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#33FF57">#33FF57</div><div class="color-info"><span>Color 5</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#28A745">#28A745</div><div class="color-info"><span>Color 6</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#20C997">#20C997</div><div class="color-info"><span>Color 7</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#17A2B8">#17A2B8</div><div class="color-info"><span>Color 8</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#007BFF">#007BFF</div><div class="color-info"><span>Color 9</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#0056B3">#0056B3</div><div class="color-info"><span>Color 10</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#6610F2">#6610F2</div><div class="color-info"><span>Color 11</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#6F42C1">#6F42C1</div><div class="color-info"><span>Color 12</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#E83E8C">#E83E8C</div><div class="color-info"><span>Color 13</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#C82333">#C82333</div><div class="color-info"><span>Color 14</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FD7E14">#FD7E14</div><div class="color-info"><span>Color 15</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF8C00">#FF8C00</div><div class="color-info"><span>Color 16</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFD700">#FFD700</div><div class="color-info"><span>Color 17</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#ADFF2F">#ADFF2F</div><div class="color-info"><span>Color 18</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#32CD32">#32CD32</div><div class="color-info"><span>Color 19</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#40E0D0">#40E0D0</div><div class="color-info"><span>Color 20</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#00CED1">#00CED1</div><div class="color-info"><span>Color 21</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#4682B4">#4682B4</div><div class="color-info"><span>Color 22</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#4169E1">#4169E1</div><div class="color-info"><span>Color 23</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#8A2BE2">#8A2BE2</div><div class="color-info"><span>Color 24</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF1493">#FF1493</div><div class="color-info"><span>Color 25</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#DC143C">#DC143C</div><div class="color-info"><span>Color 26</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#B22222">#B22222</div><div class="color-info"><span>Color 27</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF4500">#FF4500</div><div class="color-info"><span>Color 28</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF6347">#FF6347</div><div class="color-info"><span>Color 29</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFDAB9">#FFDAB9</div><div class="color-info"><span>Color 30</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#98FB98">#98FB98</div><div class="color-info"><span>Color 31</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#AFEEEE">#AFEEEE</div><div class="color-info"><span>Color 32</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#B0E0E6">#B0E0E6</div><div class="color-info"><span>Color 33</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#87CEEB">#87CEEB</div><div class="color-info"><span>Color 34</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#6495ED">#6495ED</div><div class="color-info"><span>Color 35</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#BA55D3">#BA55D3</div><div class="color-info"><span>Color 36</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#DDA0DD">#DDA0DD</div><div class="color-info"><span>Color 37</span></div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFB6C1">#FFB6C1</div><div class="color-info"><span>Color 38</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FA8072">#FA8072</div><div class="color-info"><span>Color 39</span></div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#20B2AA">#20B2AA</div><div class="color-info"><span>Color 40</span></div></div>
+  </div>
+
+  <!-- Warm Colors -->
+  <h2>🔥 Warm Colors</h2>
+  <div class="palette">
+    <div class="color-card"><div class="color-swatch" style="background:#FF4500">#FF4500</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF6347">#FF6347</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF7F50">#FF7F50</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF8C00">#FF8C00</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FFA500">#FFA500</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFD700">#FFD700</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#E9967A">#E9967A</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FA8072">#FA8072</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#CD5C5C">#CD5C5C</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#DC143C">#DC143C</div></div>
+  </div>
+
+  <!-- Cool Colors -->
+  <h2>❄️ Cool Colors</h2>
+  <div class="palette">
+    <div class="color-card"><div class="color-swatch" style="background:#00CED1">#00CED1</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#20B2AA">#20B2AA</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#3CB371">#3CB371</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#2E8B57">#2E8B57</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#4682B4">#4682B4</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#4169E1">#4169E1</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#1E90FF">#1E90FF</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#6495ED">#6495ED</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#5F9EA0">#5F9EA0</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#6A5ACD">#6A5ACD</div></div>
+  </div>
+
+  <!-- Sharp Colors -->
+  <h2>⚡ Sharp Colors</h2>
+  <div class="palette">
+    <div class="color-card"><div class="color-swatch" style="background:#FF00FF">#FF00FF</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF1493">#FF1493</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF69B4">#FF69B4</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF0000">#FF0000</div></div>
+    <div class="color-card"><div class="color-swatch" style="background:#FF2400">#FF2400</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#FFFF00">#FFFF00</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#ADFF2F">#ADFF2F</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#00FF00">#00FF00</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#00FFFF">#00FFFF</div></div>
+    <div class="color-card"><div class="color-swatch dark-text" style="background:#7CFC00">#7CFC00</div></div>
+  </div>
+
+<!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-logo"><img src="assets/Logo.jpg" alt="Footer Logo"></div>
+            
+      <ul class="footer-contact">
+        <li><a href="mailto:customerservice@bascopaints.com">info@boscopaints.com</a></li>
+        <li><a href="tel:800221331">+254 726 323 9951</a></li>
+        <li><a href="#">Get in touch</a></li>
+      </ul>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <form>
+          <input type="email" placeholder="Enter Email" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <ul class="footer-social">
+        <li><a href="#"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2025 Bosco Paints. All Rights Reserved</span>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li>|</li>
+        <li><a href="painting_services.html">Painting Services</a></li>
+        <li>|</li>
+        <li><a href="colour_catalogue.html">Choose Paints & texture</a></li>
+        <li>|</li>
+        <li><a href="ideas_gallery.html">Ideas Gallery</a></li>
+        <li>|</li>
+        <li><a href="colour_pallets.html">Choose Color</a></li>
+        <li>|</li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -9,64 +9,109 @@
 </head>
 <body>
   <!-- Header -->
-  <header class="header">
-    <div class="container header-top">
-      <ul class="user-type">
-        <li><a href="#" class="active">Homeowner</a></li>
-        <li><a href="#">Professional</a></li>
-      </ul>
-      <ul class="header-nav">
-        <li><a href="#">Price</a></li>
-        <li><a href="about-us.html">About Us</a></li>
-        <li><a href="#">Find a Store</a></li>
-        <li><a href="tel:0800221331">0800 221 331</a></li>
-        <li><a href="#">Basco Paints Uganda</a></li>
-      </ul>
-      <ul class="header-social">
-        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
-        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
-        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
-        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
-      </ul>
-    </div>
-    <div class="container header-bottom">
-      <a href="#" class="logo"><img src="assets/duracoat-logo.png" alt="Duracoat Logo"></a>
-      <nav>
-        <ul class="main-menu">
-          <li class="has-child"><a href="product-listing.html">Choose Paints & Texture</a>
-            <div class="dropdown">
-              <ul>
-                <li><a href="product-listing.html">Paints</a></li>
-                <li><a href="#">Texture Finishes</a></li>
-                <li><a href="#">Special Effects</a></li>
-                <li><a href="#">Waterproofing</a></li>
-                <li><a href="#">Protective Coating</a></li>
-                <li><a href="#">Primers & Undercoats</a></li>
-              </ul>
-              <a href="product-listing.html" class="view-all">View All</a>
-            </div>
-          </li>
-          <li><a href="colour-visualiser.html">Choose Colour</a></li>
-          <li><a href="#">Get Service</a></li>
-          <li><a href="ideas-gallery.html">Get Inspired</a></li>
-          <li><a href="#">Offers</a></li>
+<!-- Header -->
+  <header class="main-header">
+    <div class="top-bar">
+      <div class="container flex-between">
+        <ul class="user-type">
+          <!-- <div class="Header-logo"><img src="assets/Logo.jpg" alt="Header Logo" style="width:120px; height:auto;"></div> -->
+          <!-- <li><a href="#" class="active">Homeowner</a></li> -->
+          <!-- <li><a href="#">Professional</a></li> -->
         </ul>
-      </nav>
-      <div class="header-search">
-        <input type="text" placeholder="What are you looking for?">
-        <button><img src="assets/search.svg" alt="Search"></button>
+        <ul class="top-nav">
+          <!-- <li><a href="#">Price</a></li> -->
+          <li><a href="about_us.html">About Us</a></li>
+          <!-- <li><a href="#">Find a Store</a></li> -->
+           <li><a href="email:"><span class="icon-phone"></span> info@boscopaints.com</a></li>
+          <li><a href="tel:0726323995"><span class="icon-phone"></span> 0726323995</a></li>
+          <li><a href="#">Bosco Paints </a></li>
+        </ul>
+        <ul class="social-icons">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
+          <li><a href="https://wa.me/254726323995" target="_blank" aria-label="WhatsApp"> <img src="assets/icon/whatsapp.svg" alt="WhatsApp"> </a></li>
+        </ul>
       </div>
     </div>
+   <header>
+  <div class="main-bar">
+    <div class="container flex-between">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="#"><img src="assets/Logo.jpg" alt="Duracoat Logo"></a>
+      </div>
+
+      <!-- Navbar -->
+      <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="painting_services.html">Painting Services</a>
+
+        <!-- Dropdown: Paints & Texture -->
+        <div class="dropdown">
+          <button class="dropbtn">Choose Paints & Texture
+            <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="dropdown-content">
+            <div class="header">
+              <h2>Choose Paints & Texture</h2>
+            </div>
+            <div class="row">
+              <div class="column">
+                <h3>Paints</h3>
+                <a href="colour_catalogue.html"><strong>Interior</strong></a>
+                <a href="colour_catalogue.html">Exterior</a>
+                <a href="colour_catalogue.html">Metal</a>
+              </div>
+              <div class="column">
+                <h3>Texture Finishes</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+              <div class="column">
+                <h3>Putty</h3>
+                <a href="#">Link 1</a>
+                <a href="#">Link 2</a>
+                <a href="#">Link 3</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ideas Gallery -->
+        <a href="ideas_gallery.html">Ideas Gallery</a>
+
+        <!-- Dropdown: Choose Colour -->
+<div class="dropdown">
+  <button class="dropbtn">Choose Colour
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-content" style="background: url('assets/color1.jpg') no-repeat center center; background-size: cover;">
+    <div class="header">
+      <h2>Choose Colour</h2>
+    </div>
+    <div class="row">
+      <div class="column">
+        <h3>Colour Palettes</h3>
+        <a href="colour_pallets.html">Colour Palettes</a>
+      </div>
+      <div class="column">
+        <h3>Colour Visualizer</h3>
+        <a href="colour_visualiser.html">Colour Visualizer</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+   
+        <!-- Contact -->
+        <a href="contact.html">Contact</a>
+      </div>
+      <!-- End Navbar -->
   </header>
-  <!-- Slide Out Panel -->
-  <aside class="side-panel">
-    <ul>
-      <li><a href="#"><img src="assets/product-finder.png" alt=""><span>Product Finder</span></a></li>
-      <li><a href="#"><img src="assets/visualiser.png" alt=""><span>Visualiser</span></a></li>
-      <li><a href="#"><img src="assets/get-in-touch.png" alt=""><span>Get in Touch</span></a></li>
-      <li><a href="#"><img src="assets/resources.png" alt=""><span>Resources</span></a></li>
-    </ul>
-  </aside>
+  
   <!-- Spotlight -->
   <section class="spotlight">
     <div class="spotlight-desc">
@@ -124,66 +169,68 @@
         </div>
       </div>
     </div>
-    <!-- Step 2: Browse Paint Colours -->
-    <div class="step step2" style="display:none;">
-      <h3>Browse Paint Colours</h3>
-      <ul class="colour-tabs">
-        <li class="active" data-colour="all"><span style="background: #fff;"></span>All</li>
-        <li data-colour="orange"><span style="background: #FF902D;"></span>Vibrant Oranges</li>
-        <li data-colour="neutral"><span style="background: #EEE8E2;"></span>Warm Neutrals</li>
-        <!-- ... more colours ... -->
-      </ul>
-      <div class="colour-pallets">
-        <!-- Example Pallet -->
-        <div class="colour-pallet active" id="all">
-          <div class="pallet" style="background: #AA829C;">H072</div>
-          <div class="pallet" style="background: #C27A8D;">H071</div>
-          <div class="pallet" style="background: #E7B1C8;">H070</div>
-          <!-- ... more pallets ... -->
-        </div>
-        <!-- More colour-pallet divs for each tab -->
-      </div>
-      <div class="pager">
-        <a href="#" class="active">1</a>
-        <a href="#">2</a>
-        <a href="#">3</a>
-        <span>...</span>
-        <a href="#">Next</a>
-      </div>
-      <a class="next-step" href="#">Next</a>
-    </div>
-    <!-- Step 3: Visualize Your Room -->
-    <div class="step step3" style="display:none;">
-      <h3>Visualize Your Room</h3>
-      <div class="visualise-controls">
-        <button class="download-btn">Download Now</button>
-        <button class="reset-btn">Reset</button>
-      </div>
-      <div class="visual-room">
-        <canvas id="room-canvas" width="600" height="300"></canvas>
-      </div>
-    </div>
-  </section>
-  <!-- Store Locator -->
-  <section class="store-locator">
-    <h3>Find your nearest store</h3>
-    <input type="text" placeholder="Enter City to locate a store">
-    <button>Search</button>
-  </section>
+     <h1>Color Palette (40 Colors)</h1>
+
+  <div class="palette">
+    <!-- Row 1 -->
+    <div class="color-box" style="background:#FF5733;"><span class="color-label">#FF5733</span></div>
+    <div class="color-box" style="background:#FF6F61;"><span class="color-label">#FF6F61</span></div>
+    <div class="color-box" style="background:#FFC300;"><span class="color-label">#FFC300</span></div>
+    <div class="color-box" style="background:#DAF7A6;"><span class="color-label">#DAF7A6</span></div>
+    <div class="color-box" style="background:#33FF57;"><span class="color-label">#33FF57</span></div>
+    <div class="color-box" style="background:#28A745;"><span class="color-label">#28A745</span></div>
+    <div class="color-box" style="background:#20C997;"><span class="color-label">#20C997</span></div>
+    <div class="color-box" style="background:#17A2B8;"><span class="color-label">#17A2B8</span></div>
+
+    <!-- Row 2 -->
+    <div class="color-box" style="background:#007BFF;"><span class="color-label">#007BFF</span></div>
+    <div class="color-box" style="background:#0056B3;"><span class="color-label">#0056B3</span></div>
+    <div class="color-box" style="background:#6610F2;"><span class="color-label">#6610F2</span></div>
+    <div class="color-box" style="background:#6F42C1;"><span class="color-label">#6F42C1</span></div>
+    <div class="color-box" style="background:#E83E8C;"><span class="color-label">#E83E8C</span></div>
+    <div class="color-box" style="background:#C82333;"><span class="color-label">#C82333</span></div>
+    <div class="color-box" style="background:#FD7E14;"><span class="color-label">#FD7E14</span></div>
+    <div class="color-box" style="background:#FF8C00;"><span class="color-label">#FF8C00</span></div>
+
+    <!-- Row 3 -->
+    <div class="color-box" style="background:#FFD700;"><span class="color-label">#FFD700</span></div>
+    <div class="color-box" style="background:#ADFF2F;"><span class="color-label">#ADFF2F</span></div>
+    <div class="color-box" style="background:#32CD32;"><span class="color-label">#32CD32</span></div>
+    <div class="color-box" style="background:#40E0D0;"><span class="color-label">#40E0D0</span></div>
+    <div class="color-box" style="background:#00CED1;"><span class="color-label">#00CED1</span></div>
+    <div class="color-box" style="background:#4682B4;"><span class="color-label">#4682B4</span></div>
+    <div class="color-box" style="background:#4169E1;"><span class="color-label">#4169E1</span></div>
+    <div class="color-box" style="background:#8A2BE2;"><span class="color-label">#8A2BE2</span></div>
+
+    <!-- Row 4 -->
+    <div class="color-box" style="background:#FF1493;"><span class="color-label">#FF1493</span></div>
+    <div class="color-box" style="background:#DC143C;"><span class="color-label">#DC143C</span></div>
+    <div class="color-box" style="background:#B22222;"><span class="color-label">#B22222</span></div>
+    <div class="color-box" style="background:#FF4500;"><span class="color-label">#FF4500</span></div>
+    <div class="color-box" style="background:#FF6347;"><span class="color-label">#FF6347</span></div>
+    <div class="color-box" style="background:#FFDAB9;"><span class="color-label">#FFDAB9</span></div>
+    <div class="color-box" style="background:#98FB98;"><span class="color-label">#98FB98</span></div>
+    <div class="color-box" style="background:#AFEEEE;"><span class="color-label">#AFEEEE</span></div>
+
+    <!-- Row 5 -->
+    <div class="color-box" style="background:#B0E0E6;"><span class="color-label">#B0E0E6</span></div>
+    <div class="color-box" style="background:#87CEEB;"><span class="color-label">#87CEEB</span></div>
+    <div class="color-box" style="background:#6495ED;"><span class="color-label">#6495ED</span></div>
+    <div class="color-box" style="background:#BA55D3;"><span class="color-label">#BA55D3</span></div>
+    <div class="color-box" style="background:#DDA0DD;"><span class="color-label">#DDA0DD</span></div>
+    <div class="color-box" style="background:#FFB6C1;"><span class="color-label">#FFB6C1</span></div>
+    <div class="color-box" style="background:#FA8072;"><span class="color-label">#FA8072</span></div>
+    <div class="color-box" style="background:#20B2AA;"><span class="color-label">#20B2AA</span></div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-top">
-      <div class="footer-logo"><img src="assets/footer-logo.png" alt="Footer Logo"></div>
-      <div class="footer-desc">
-        <p>Basco Products (K) Ltd. is a leading paint manufacturer committed to delivering superior and innovative products.</p>
-        <a href="#">Read More</a>
-      </div>
-      <ul class="footer-links">
-        <li><a href="#">About Us</a></li>
-      </ul>
+      <div class="footer-logo"><img src="assets/Logo.jpg" alt="Footer Logo"></div>
+            
       <ul class="footer-contact">
-        <li><a href="mailto:customerservice@bascopaints.com">customerservice@bascopaints.com</a></li>
-        <li><a href="tel:800221331">0800 221 331</a></li>
+        <li><a href="mailto:customerservice@bascopaints.com">info@boscopaints.com</a></li>
+        <li><a href="tel:800221331">+254 726 323 9951</a></li>
         <li><a href="#">Get in touch</a></li>
       </ul>
       <div class="newsletter">
@@ -194,28 +241,28 @@
         </form>
       </div>
       <ul class="footer-social">
-        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
-        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
-        <li><a href="#"><img src="assets/twitter.svg" alt="Twitter"></a></li>
-        <li><a href="#"><img src="assets/youtube.svg" alt="YouTube"></a></li>
+        <li><a href="#"><img src="assets/icon/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/icon/instagram.svg" alt="Instagram"></a></li>
+        <li><a href="#"><img src="assets/icon/twitter.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/icon/youtube.svg" alt="YouTube"></a></li>
       </ul>
     </div>
     <div class="container footer-bottom">
-      <span>&copy; 2025 Basco Paints. All Rights Reserved</span>
+      <span>&copy; 2025 Bosco Paints. All Rights Reserved</span>
       <ul>
-        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="home.html">Home</a></li>
         <li>|</li>
-        <li><a href="#">Terms and Conditions</a></li>
+        <li><a href="painting_services.html">Painting Services</a></li>
         <li>|</li>
-        <li><a href="#">Disclaimer</a></li>
+        <li><a href="colour_catalogue.html">Choose Paints & texture</a></li>
         <li>|</li>
-        <li><a href="#">Sitemap</a></li>
+        <li><a href="ideas_gallery.html">Ideas Gallery</a></li>
+        <li>|</li>
+        <li><a href="colour_pallets.html">Choose Color</a></li>
+        <li>|</li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="loyalty-app">
-        <span>Download the Zawadika Loyalty App</span>
-        <a href="#"><img src="assets/app-store-icon.png" alt="App Store"></a>
-        <a href="#"><img src="assets/google-play-icon.png" alt="Google Play"></a>
-      </div>
+      
     </div>
   </footer>
   <script src="script.js"></script>
